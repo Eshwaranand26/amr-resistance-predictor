@@ -1,0 +1,27 @@
+#python 3.13 on purpose.on 3.15 there is no onnxruntime wheel yet,which breaks chromadb
+
+#data
+pandas
+numpy
+matplotlib
+seaborn
+requests
+
+#models
+scikit-learn
+xgboost
+
+#notebooks
+ipykernel
+jupyter
+nbconvert
+
+#genai
+python-dotenv
+langchain-core
+langchain-groq
+langchain-huggingface
+langchain-chroma
+chromadb
+sentence-transformers
+shap

@@ -1,0 +1,9 @@
+.venv/
+.venv-py315-broken/
+__pycache__/
+.env
+
+#rebuilt by the scripts,not worth versioning
+data/
+models/
+chroma_db/
